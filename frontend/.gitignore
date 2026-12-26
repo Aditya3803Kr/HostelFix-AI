@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+env/
+
+# Build and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
