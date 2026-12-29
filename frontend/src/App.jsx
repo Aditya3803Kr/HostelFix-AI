@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import api from "./api/api";
 import "./App.css";
 import { supabase } from "./lib/supabase";
-import Auth from "./Auth";
+import Auth from "./auth";
 
 const CATEGORIES = ["Electrical", "Plumbing", "Furniture", "Cleaning", "Internet", "Other"];
 const PRIORITIES = ["Low", "Medium", "High"];
