@@ -167,6 +167,7 @@ def get_my_profile(user_id: str = Depends(get_current_user)):
         }
 
     except Exception:
+        print("GET /me PROFILE ERROR:", repr(e))
         raise HTTPException(
             status_code=500,
             detail="Could not retrieve user profile."
