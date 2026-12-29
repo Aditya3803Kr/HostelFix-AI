@@ -166,7 +166,7 @@ def get_my_profile(user_id: str = Depends(get_current_user)):
             "created_at": row[3].isoformat(),
         }
 
-    except Exception:
+    except Exception as e:
         print("GET /me PROFILE ERROR:", repr(e))
         raise HTTPException(
             status_code=500,
